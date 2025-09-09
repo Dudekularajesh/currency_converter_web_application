@@ -69,7 +69,9 @@ This project uses mock exchange rates stored in JavaScript for demo purposes. Fo
 
 **📸 Screenshots**
 
-Desktop View	Mobile View
+Here is how the web site looks:
+![Gameplay Screenshot](assets/image_1.png)
+![Gameplay Screenshot](assets/image_2.png)
 
 **📜 License**
 This project is open source and available under the MIT License.
